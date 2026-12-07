@@ -21,6 +21,7 @@ body {
 .icone {
   width: 40px;
   height: 40px;
+  flex-shrink: 0;
   border-radius: 50%;
   background: #ede9fe;
   color: #4f46e5;
@@ -44,8 +45,14 @@ body {
   border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
+  transition: background-color 0.2s ease;
 }
 
 .btn-trevix:hover {
   background: #4338ca;
+}
+
+.btn-trevix:focus-visible {
+  outline: 2px solid #312e81;
+  outline-offset: 2px;
 }
