@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trevix - Dashboard de Assinaturas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+  <header class="bg-trevix">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <h1 class="text-2xl font-bold text-white">Trevix</h1>
+      <nav class="flex gap-3 sm:gap-6 text-sm text-white">
+        <a href="#" class="font-semibold underline">Painel</a>
+        <a href="#" class="opacity-80">Assinaturas</a>
+        <a href="#" class="opacity-80">Metas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-6">
+    <h2 class="text-xl sm:text-2xl font-bold mb-1">Olá! Veja suas assinaturas</h2>
+    <p class="text-slate-500 mb-6">Entenda para onde seu dinheiro está indo todo mês.</p>
+
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+      <div class="card-trevix">
+        <p class="text-sm text-slate-500">Gasto no mês</p>
+        <p class="text-3xl font-bold text-trevix-cor">R$ 264,59</p>
+      </div>
+      <div class="card-trevix">
+        <p class="text-sm text-slate-500">Gasto no ano</p>
+        <p class="text-3xl font-bold text-trevix-cor">R$ 3.175,08</p>
+      </div>
+      <div class="card-trevix">
+        <p class="text-sm text-slate-500">Próxima cobrança</p>
+        <p class="text-3xl font-bold text-trevix-cor">Dia 10</p>
+        <p class="text-sm text-slate-500">Netflix - R$ 55,90</p>
+      </div>
+    </section>
+
+    <section class="card-trevix mb-6">
+      <h3 class="text-lg font-bold mb-4">Minhas assinaturas</h3>
+      <ul class="divide-y divide-slate-200">
+        <li class="flex items-center justify-between py-3">
+          <div class="flex items-center gap-3">
+            <span class="icone">N</span>
+            <div>
+              <p class="font-semibold">Netflix</p>
+              <p class="text-xs text-slate-500">Cobrança dia 10</p>
+            </div>
+          </div>
+          <p class="font-semibold">R$ 55,90</p>
+        </li>
+        <li class="flex items-center justify-between py-3">
+          <div class="flex items-center gap-3">
+            <span class="icone">S</span>
+            <div>
+              <p class="font-semibold">Spotify</p>
+              <p class="text-xs text-slate-500">Cobrança dia 15</p>
+            </div>
+          </div>
+          <p class="font-semibold">R$ 23,90</p>
+        </li>
+        <li class="flex items-center justify-between py-3">
+          <div class="flex items-center gap-3">
+            <span class="icone">G</span>
+            <div>
+              <p class="font-semibold">Game Pass</p>
+              <p class="text-xs text-slate-500">Cobrança dia 20</p>
+            </div>
+          </div>
+          <p class="font-semibold">R$ 49,99</p>
+        </li>
+        <li class="flex items-center justify-between py-3">
+          <div class="flex items-center gap-3">
+            <span class="icone">A</span>
+            <div>
+              <p class="font-semibold">Academia</p>
+              <p class="text-xs text-slate-500">Cobrança dia 5</p>
+            </div>
+          </div>
+          <p class="font-semibold">R$ 119,90</p>
+        </li>
+        <li class="flex items-center justify-between py-3">
+          <div class="flex items-center gap-3">
+            <span class="icone">i</span>
+            <div>
+              <p class="font-semibold">Armazenamento na nuvem</p>
+              <p class="text-xs text-slate-500">Cobrança dia 25</p>
+            </div>
+          </div>
+          <p class="font-semibold">R$ 14,90</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="alerta">
+      <h3 class="font-bold mb-1">Pouco utilizado</h3>
+      <p class="text-sm">Você abriu o Game Pass só 2 vezes este mês. Cancelar pode economizar R$ 599,88 por ano.</p>
+      <a href="#" class="btn-trevix inline-block mt-3">Ver sugestões</a>
+    </section>
+  </main>
+
+  <footer class="text-center text-sm text-slate-500 py-6">
+    Trevix - Controle simples das suas assinaturas
+  </footer>
+
+</body>
+</html>
